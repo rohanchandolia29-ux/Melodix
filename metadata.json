@@ -1,0 +1,6 @@
+{
+  "name": "Velvet The Lightning app",
+  "description": "Velvet The Lightning app — Cinematic Windows desktop music companion with Dynamic Island, word-by-word 3D lyrics, Beat Glow edge lighting, typing keycap, and audio-reactive live wallpapers. developed by Rohan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
